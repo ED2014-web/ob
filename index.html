@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Observations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Observations</h1>
+    <div class="form-container">
+        <label for="eleve">Élève :</label>
+        <select id="eleve">
+            <option value="Elouan">Elouan</option>
+            <option value="Gabriel">Gabriel</option>
+            <option value="Timéo">Timéo</option>
+        </select>
+
+        <label for="type">Type :</label>
+        <select id="type">
+            <option value="Travail">Travail</option>
+            <option value="Discipline">Discipline</option>
+        </select>
+
+        <label for="photo">Scanner / téléverser une photo :</label>
+        <input type="file" id="photo" accept="image/*" capture="camera">
+
+        <div id="resultat" class="resultat" contenteditable="true" placeholder="Le texte détecté apparaîtra ici..."></div>
+
+        <button id="enregistrer">Enregistrer l'observation</button>
+    </div>
+
+    <h2>Liste des observations</h2>
+    <div id="liste"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
